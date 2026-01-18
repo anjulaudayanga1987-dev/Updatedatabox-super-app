@@ -14,7 +14,7 @@ const Register = () => {
     setSuccess(false);
     try {
       // Backend එකට දත්ත යැවීම (Port 5000)
-      const res = await axios.post("http://localhost:5000/api/auth/register", {
+      const res = await axios.post("https://updatedatabox-super-app-production.up.railway.app/api/auth/register", {
         username,
         email,
         password,
